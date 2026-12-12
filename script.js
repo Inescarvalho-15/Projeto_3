@@ -6,7 +6,7 @@
 		if(Smurfs>= Dado){
 			document.write("<h2>Subtração ( Número de Smurfs - Número do Dado):" + (Smurfs - Dado)+"</h2>");
 		}else{
-			document.write("<h2>Número de Smurfs insuficiente</h2>");
+			document.write("<h2>Subtração:Número de Smurfs insuficiente</h2>");
 		}
 		document.write("<h2>Multiplicação ( Número de Smurfs x Número do Dado):" + (Smurfs * Dado)+"</h2>");	
 		document.write("<h2>Divisão (Número de Smurfs / Número do Dado):" + (Smurfs / Dado)+"</h2>");
